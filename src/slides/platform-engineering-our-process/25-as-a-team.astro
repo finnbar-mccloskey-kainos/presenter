@@ -1,0 +1,22 @@
+---
+import Content from "../../templates/Content.astro";
+import Overlay from "../../templates/Overlay.astro";
+import { speakerNames } from "./config";
+
+export const sectionTitle = "Next steps";
+---
+
+<Overlay speaker={speakerNames[3]} logo>
+    <Content>
+        <h2>Working as a team</h2>
+        <p>Overall, we worked well as a team throughout the project.</p>
+        <ul>
+            <li>Communicated clearly about what we were working on.</li>
+            <li>Made sure we all understood eachother's work.</li>
+            <li>
+                Using AI effectively without losing sight of our own
+                understanding.
+            </li>
+        </ul>
+    </Content>
+</Overlay>
