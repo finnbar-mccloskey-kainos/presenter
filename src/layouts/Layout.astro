@@ -3,7 +3,7 @@ export interface Props {
 	title: string;
 }
 
-const {title} = Astro.props;
+const { title } = Astro.props;
 ---
 
 <html lang="en">
@@ -20,10 +20,14 @@ const {title} = Astro.props;
 </html>
 
 <style>
-
-	body, html {
-		font-family: Century Gothic, Arial, Helvetica, sans-serif;
-		margin: 0; 
+	body,
+	html {
+		font-family:
+			Century Gothic,
+			Arial,
+			Helvetica,
+			sans-serif;
+		margin: 0;
 		padding: 0;
 		print-color-adjust: exact;
 		-webkit-print-color-adjust: exact;
@@ -44,11 +48,14 @@ const {title} = Astro.props;
 </style>
 
 <style is:global>
-
 	.img-fill {
 		width: 100%;
 		height: 100%;
 		object-fit: contain;
+	}
+
+	.img-fill-height {
+		height: 80%;
 	}
 
 	h1 {
@@ -69,7 +76,9 @@ const {title} = Astro.props;
 		font-size: 2rem;
 	}
 
-	p, li, .small {
+	p,
+	li,
+	.small {
 		margin-top: 0.5rem;
 		margin-bottom: 0.5rem;
 		font-size: 1.5rem;

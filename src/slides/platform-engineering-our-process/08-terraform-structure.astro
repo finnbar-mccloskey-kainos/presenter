@@ -4,21 +4,30 @@ import Overlay from "../../templates/Overlay.astro";
 import Row from "../../templates/Row.astro";
 import CodeBlock from "../../templates/CodeBlock.astro";
 import { speakerNames } from "./config";
+
+export const sectionTitle = "Infrastructure as code";
 ---
 
 <Overlay speaker={speakerNames[2]} logo>
     <Content>
-        <h2>Organising Terraform</h2>
+        <h2>Terraform: Dev and Prod environments</h2>
         <Row>
             <div>
-                <CodeBlock lang="text" code={`my-infrastructure/
-├── main.tf
-├── variables.tf
-├── outputs.tf
-├── providers.tf
-├── env.tfvars
-└── modules/
-    └── networking/`} />
+                <CodeBlock
+                    lang="text"
+                    code={`infra/
+└── envs/dev/
+    ├── backend.tf
+    └── main.tf
+
+    envs/prod/
+    ├── backend.tf
+    └── main.tf
+    
+    modules/app/
+    ├── keyvault.tf
+    └── containerapps.tf`}
+                />
             </div>
             <div>
                 <ul>
