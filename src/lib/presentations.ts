@@ -1,3 +1,5 @@
+import { compareSlidePaths } from "./slide-order";
+
 export interface SlideModule {
     default: any;
     sectionTitle?: string;
@@ -10,7 +12,7 @@ export interface Presentation {
     slides: SlideModule[];
 }
 
-const slideModules = import.meta.glob<SlideModule>("../slides/*/*.astro", {
+const slideModules = import.meta.glob<SlideModule>("../slides/*/**/*.astro", {
     eager: true,
 });
 
@@ -26,7 +28,7 @@ export function getPresentations(): Presentation[] {
     const grouped = new Map<string, [string, SlideModule][]>();
 
     for (const [path, slide] of Object.entries(slideModules)) {
-        const [, slug, file] = path.match(/\.\.\/slides\/([^/]+)\/([^/]+)$/)!;
+        const [, slug, file] = path.match(/\.\.\/slides\/([^/]+)\/(.+)$/)!;
         if (!grouped.has(slug)) grouped.set(slug, []);
         grouped.get(slug)!.push([file, slide]);
     }
@@ -37,7 +39,7 @@ export function getPresentations(): Presentation[] {
             slug,
             title: toTitle(slug),
             slides: files
-                .sort(([a], [b]) => a.localeCompare(b))
+                .sort(([a], [b]) => compareSlidePaths(a, b))
                 .map(([, slide]) => slide),
         }));
 }

@@ -1,0 +1,27 @@
+---
+import Content from "../../../templates/Content.astro";
+import Overlay from "../../../templates/Overlay.astro";
+import { speakerNames } from "../config";
+
+export const sectionTitle = "Next steps";
+---
+
+<Overlay speaker={speakerNames[3]} logo>
+    <Content>
+        <h2>What's next?</h2>
+        <ul>
+            <li>
+                Set up automatic deployment to production with a stable tag.
+            </li>
+            <li>Enhance network security through virtual networks.</li>
+            <li>
+                Integrate our end-to-end test suite into the CI pipeline
+                further.
+            </li>
+            <li>
+                Implement load balancing and an always-on container instance (if
+                this were a real site).
+            </li>
+        </ul>
+    </Content>
+</Overlay>

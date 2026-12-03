@@ -1,0 +1,28 @@
+---
+import Content from "../../../templates/Content.astro";
+import Overlay from "../../../templates/Overlay.astro";
+import Row from "../../../templates/Row.astro";
+import { speakerNames } from "../config";
+---
+
+<Overlay speaker={speakerNames[3]} logo>
+    <Content>
+        <Row>
+            <span>
+                <h2>Alerts</h2>
+                <ul>
+                    <li>Error rate &gt; 5%</li>
+                    <li>Response time &gt; 1s</li>
+                    <li>Avg. CPU usage &gt; 80%</li>
+                    <li>DB Disk usage &gt; 80%</li>
+                </ul>
+            </span>
+            <span>
+                <img
+                    style="width: 50%"
+                    src="/presenter/platform-engineering/alert.jpeg"
+                />
+            </span>
+        </Row>
+    </Content>
+</Overlay>

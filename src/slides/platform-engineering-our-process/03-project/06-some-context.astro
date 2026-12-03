@@ -1,0 +1,35 @@
+---
+import Content from "../../../templates/Content.astro";
+import Overlay from "../../../templates/Overlay.astro";
+import Row from "../../../templates/Row.astro";
+import { speakerNames } from "../config";
+---
+
+<Overlay speaker={speakerNames[2]} logo>
+    <Content>
+        <h2>Some context</h2>
+        <p>A little about our e-commerce website</p>
+        <Row alignment="stretch">
+            <div>
+                <h3>Architecture</h3>
+                <ul>
+                    <li>Postgres database</li>
+                    <li>ExpressJS backend</li>
+                    <li>Server-rendered frontend</li>
+                    <li>User authentication with JWTs</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Features</h3>
+                <ul>
+                    <li>Basket</li>
+                    <li>Reviews</li>
+                    <li>Checkout (Stripe)</li>
+                    <li>Order history</li>
+                    <li>Product search and filtering</li>
+                    <li>Admin dashboard</li>
+                </ul>
+            </div>
+        </Row>
+    </Content>
+</Overlay>

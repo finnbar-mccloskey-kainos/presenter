@@ -1,0 +1,14 @@
+---
+import Content from "../../../templates/Content.astro";
+import Overlay from "../../../templates/Overlay.astro";
+import { speakerNames } from "../config";
+---
+
+<Overlay speaker={speakerNames[0]} logo>
+    <Content>
+        <img
+            class="img-fill"
+            src="/presenter/platform-engineering/ci-frontend-merge.png"
+        />
+    </Content>
+</Overlay>

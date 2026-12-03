@@ -1,0 +1,17 @@
+---
+import Content from "../../../templates/Content.astro";
+import Overlay from "../../../templates/Overlay.astro";
+import { speakerNames } from "../config";
+
+export const sectionTitle = "Making changes";
+---
+
+<Overlay speaker={speakerNames[0]} logo>
+    <Content>
+        <img
+            class="img-fill"
+            src="/presenter/platform-engineering/prod-still-broken.png"
+        />
+    </Content>
+</Overlay>
+---

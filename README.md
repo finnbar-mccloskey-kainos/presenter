@@ -38,7 +38,25 @@ A slide deck framework built with [Astro](https://astro.build). Slides are Astro
 ## Creating a presentation
 
 1. Create a folder under `src/slides/`, such as `src/slides/my-talk/`. The folder name is used as the URL (`/my-talk`). It is also turned into the display title by replacing hyphens and underscores with spaces and capitalising each word ("My Talk").
-2. Add one `.astro` file per slide. Slides are shown in filename order, so prefix them with numbers (`01-title.astro`, `02-agenda.astro`, ...).
+2. Add one `.astro` file per slide, either directly in the deck or in nested section folders.
+   Files and folders are sorted alphabetically together at each level. Each folder's contents
+   are shown in that same order before moving to the next sibling, with no fixed nesting limit.
+   Prefix files and folders with numbers to control their order; numbering can restart inside
+   each folder. For example, this deck plays from top to bottom:
+
+```text
+my-talk/
+├── 01-title.astro
+├── 02-section/
+│   ├── 01-introduction.astro
+│   ├── 02-details.astro
+│   └── 03-subsection/
+│       └── 01-example.astro
+└── 03-questions.astro
+```
+
+   Only `.astro` files become slides. Nested folders remain part of the same deck, not separate
+   presentations. Slide numbers and permalinks stay sequential across the whole deck.
 3. To list a slide in the agenda, export a `sectionTitle`:
 
 ```astro
