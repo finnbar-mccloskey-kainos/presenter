@@ -1,0 +1,22 @@
+---
+import Overlay from "../../../templates/Overlay.astro";
+import { speakerNames } from "../config";
+import Content from "../../../templates/Content.astro";
+
+export const sectionTitle = "Our Application";
+---
+
+<Overlay speaker={speakerNames[2]} logo>
+    <Content>
+        <h2>Our Application</h2>
+        <p>E-commerce website selling mole-related merchandise.</p>
+        <ul>
+            <li>User authentication</li>
+            <li>Basket</li>
+            <li>Product viewing, search and category filtering</li>
+            <li>Reviews</li>
+            <li>Payments via Stripe integration</li>
+            <li>Admin dashboard for managing products and users</li>
+        </ul>
+    </Content>
+</Overlay>

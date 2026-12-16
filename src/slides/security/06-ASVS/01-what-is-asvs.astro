@@ -1,0 +1,32 @@
+---
+import Overlay from "../../../templates/Overlay.astro";
+import { speakerNames } from "../config";
+import Content from "../../../templates/Content.astro";
+import Row from "../../../templates/Row.astro";
+
+export const sectionTitle = "ASVS";
+---
+
+<Overlay speaker={speakerNames[1]} logo>
+    <Content>
+        <Row>
+            <div>
+                <h2>ASVS</h2>
+                <p>A set of rules and guidelines for application security.</p>
+                <p>
+                    It comes in multiple levels of security for different risk
+                    levels of applications.
+                </p>
+                <p>We aimed for ASVS level 2 compliance.</p>
+            </div>
+            <div>
+                <img
+                    src="/presenter/security/asvs.svg"
+                    alt="Checkov logo"
+                    class="img-fill"
+                />
+            </div>
+        </Row>
+    </Content>
+</Overlay>
+---

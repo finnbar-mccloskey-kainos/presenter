@@ -1,0 +1,27 @@
+---
+import Overlay from "../../../../templates/Overlay.astro";
+import { speakerNames } from "../../config";
+import Content from "../../../../templates/Content.astro";
+import CodeBlock from "../../../../templates/CodeBlock.astro";
+
+export const sectionTitle = "Discovering Threats";
+---
+
+<Overlay speaker={speakerNames[0]} logo>
+    <Content>
+        <h2>SQL Injection</h2>
+        <p>
+            SQL injection occurs when user input is put into an SQL query
+            without escaping. For example:
+        </p>
+        <CodeBlock
+            code={"SELECT * FROM Users WHERE Email = '{user_provided_email}'"}
+            lang={"sql"}
+        />
+        <p>
+            SQLMap is a tool used to automate SQL injection vulnerabilities by
+            testing inputs. We ran it on our local website, and it didn't detect
+            any SQL injection vulnerabilities.
+        </p>
+    </Content>
+</Overlay>

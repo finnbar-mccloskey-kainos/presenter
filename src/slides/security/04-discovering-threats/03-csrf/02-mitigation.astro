@@ -1,0 +1,27 @@
+---
+import Overlay from "../../../../templates/Overlay.astro";
+import { speakerNames } from "../../config";
+import Content from "../../../../templates/Content.astro";
+import Note from "../../../../templates/Note.astro";
+---
+
+<Overlay speaker={speakerNames[0]} logo>
+    <Content>
+        <h2>Mitigation</h2>
+        <p>
+            Add an unpredictable value to URLs for sensitive actions like
+            deleting an account.
+        </p>
+        <p>Our token includes hashed values for:</p>
+        <ul>
+            <li>A timestamp</li>
+            <li>User session</li>
+            <li>Private server secret</li>
+        </ul>
+        <Note>
+            Hashed values are not the only option. Random values can be used
+            too, but they need to be stored in the database, unlike hashed
+            values.
+        </Note>
+    </Content>
+</Overlay>

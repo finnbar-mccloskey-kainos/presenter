@@ -1,0 +1,39 @@
+---
+import Overlay from "../../../templates/Overlay.astro";
+import { speakerNames } from "../config";
+import Content from "../../../templates/Content.astro";
+import Grid from "../../../templates/Grid.astro";
+import NumberedBox from "../../../templates/NumberedBox.astro";
+
+export const sectionTitle = "Threat modelling";
+---
+
+<Overlay speaker={speakerNames[2]} logo>
+    <Content>
+        <h2>STRIDE</h2>
+        <p>
+            STRIDE is a threat modeling framework that categorizes threats into
+            six types:
+        </p>
+        <Grid>
+            <NumberedBox title="Spoofing" number={"S"}>
+                Pretending to be someone else
+            </NumberedBox>
+            <NumberedBox title="Tampering" number={"T"}>
+                Modifying data or code without authorization
+            </NumberedBox>
+            <NumberedBox title="Repudiation" number={"R"}>
+                Denying having performed an action due to insufficient logs
+            </NumberedBox>
+            <NumberedBox title="Information Disclosure" number={"I"}>
+                Exposing sensitive information
+            </NumberedBox>
+            <NumberedBox title="Denial of Service" number={"D"}>
+                Disrupting service availability by overwhelming resources
+            </NumberedBox>
+            <NumberedBox title="Elevation of Privilege" number={"E"}>
+                Gaining unauthorized access to higher privileges
+            </NumberedBox>
+        </Grid>
+    </Content>
+</Overlay>

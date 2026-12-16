@@ -1,0 +1,24 @@
+---
+import Overlay from "../../../../templates/Overlay.astro";
+import { speakerNames } from "../../config";
+import Content from "../../../../templates/Content.astro";
+---
+
+<Overlay speaker={speakerNames[0]} logo>
+    <Content>
+        <h2>CSRF</h2>
+        <p>Cross site request forgery</p>
+        <ul>
+            <li>
+                A user signed into their account on our site clicks a link or
+                form from a malicious website
+            </li>
+            <li>The link points to the delete account endpoint on our site</li>
+            <li>
+                The user's browser sends the request to our server with the JWT
+                cookie
+            </li>
+            <li>The account is deleted</li>
+        </ul>
+    </Content>
+</Overlay>

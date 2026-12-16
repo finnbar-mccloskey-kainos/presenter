@@ -1,0 +1,16 @@
+---
+import Overlay from "../../../templates/Overlay.astro";
+import { speakerNames } from "../config";
+import Content from "../../../templates/Content.astro";
+---
+
+<Overlay speaker={speakerNames[2]} logo>
+    <Content>
+        <h2>Threat Model</h2>
+        <img
+            class="img-fill"
+            src="/presenter/security/flow-diagram.png"
+            alt="Flow diagram illustrating the threat model"
+        />
+    </Content>
+</Overlay>

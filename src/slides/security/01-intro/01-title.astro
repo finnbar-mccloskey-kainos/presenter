@@ -1,0 +1,11 @@
+---
+import Title from "../../../templates/Title.astro";
+import { speakerNames } from "../config";
+---
+
+<Title>
+    Securing our E-commerce site
+    <span slot="subtitle">
+        Team C Pending | {speakerNames.join(", ")}
+    </span>
+</Title>

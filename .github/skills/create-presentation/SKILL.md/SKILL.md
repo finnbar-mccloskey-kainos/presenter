@@ -46,9 +46,10 @@ import Agenda from "../../templates/Agenda.astro";
 5. Based on the user's prompt, come up with a plan for sections for the presentation.
 6. If there are multiple speakers, distribute the sections evenly amongst indexes in the speaker config, unless the user has told you what each speaker will cover. If there are more sections than speakers, each speaker should only speak once, so give speakers sections that are next to eachother.
 7. For each section, create a plan for what should be covered in each slide.
-8. For each slide in each section, create an Astro component file in the presentation directory with a filename that follows the pattern %2-digit- slide-number%-%section-slug%-%slide-number%.astro. 
-9. Following the plan for the section, populate the slides according to the slide guide described later in this skill.
-10. At the end of the presentation, add a slide for Q&A:
+8. Create a directory for each section within the presentation directory: src/slides/%presentation-title-slug%/%2-digit-section-number%-%section-title-slug%/
+9. For each slide in each section, create an Astro component file in the section directory with a filename that follows the pattern %2-digit-slide-number-within-section%-%slide-title-slug%.astro. 
+10. Following the plan for the section, populate the slides according to the slide guide described later in this skill.
+11. At the end of the presentation, add a slide for Q&A:
 ```astro
 ---
 import Title from "../../templates/Title.astro";
