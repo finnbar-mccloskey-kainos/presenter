@@ -1,0 +1,30 @@
+---
+import Overlay from "../../../templates/Overlay.astro";
+import { speakerNames } from "../config";
+import Content from "../../../templates/Content.astro";
+import Row from "../../../templates/Row.astro";
+---
+
+<Overlay speaker={speakerNames[0]} logo>
+    <Content>
+        <Row>
+            <div>
+                <h2>Google OAuth</h2>
+                <ul>
+                    <li>OAuth is a protocol used for authorization</li>
+                    <li>Avoids storing credentials directly</li>
+                    <li>More convenient for users</li>
+                    <li>Take advantage of Google's security, e.g. MFA</li>
+                </ul>
+            </div>
+            <div>
+                <img
+                    src="/presenter/security/googlecloud.png"
+                    alt="Stripe"
+                    class="img-fill"
+                />
+            </div>
+        </Row>
+    </Content>
+</Overlay>
+---

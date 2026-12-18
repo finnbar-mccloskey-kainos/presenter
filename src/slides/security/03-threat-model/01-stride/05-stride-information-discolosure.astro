@@ -1,0 +1,14 @@
+---
+import Overlay from "../../../../templates/Overlay.astro";
+import { speakerNames } from "../../config";
+import Content from "../../../../templates/Content.astro";
+---
+
+<Overlay speaker={speakerNames[2]} logo>
+    <Content>
+        <h1>
+            STR<span style="color:var(--color-kainos-green);">I</span>DE
+        </h1>
+        <p>Information Disclosure</p>
+    </Content>
+</Overlay>

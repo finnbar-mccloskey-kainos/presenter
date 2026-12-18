@@ -10,17 +10,13 @@ import Row from "../../../templates/Row.astro";
         <Row>
             <div>
                 <h2>Gitleaks</h2>
+                <ul>
+                    <li>Scans for hardcoded secrets in the repository</li>
+                    <li>Finds API keys, passwords, and tokens</li>
+                </ul>
                 <p>
-                    Gitleaks checks your repo for secrets and sensitive
-                    information.
-                </p>
-                <p>
-                    It scans the repository for hardcoded secrets like API keys,
-                    passwords, and tokens.
-                </p>
-                <p>
-                    We also run it on every push, so that secret keys can be
-                    quickly reset.
+                    Runs on every push to catch secrets early, so we can reset
+                    them before an attacker uses them.
                 </p>
             </div>
             <div>

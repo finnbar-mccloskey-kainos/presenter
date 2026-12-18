@@ -12,16 +12,11 @@ import Note from "../../../../templates/Note.astro";
             Add an unpredictable value to URLs for sensitive actions like
             deleting an account.
         </p>
-        <p>Our token includes hashed values for:</p>
         <ul>
             <li>A timestamp</li>
             <li>User session</li>
             <li>Private server secret</li>
         </ul>
-        <Note>
-            Hashed values are not the only option. Random values can be used
-            too, but they need to be stored in the database, unlike hashed
-            values.
-        </Note>
+        <Note>You could also use random values</Note>
     </Content>
 </Overlay>
